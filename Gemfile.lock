@@ -125,7 +125,7 @@ GEM
     erubi (1.13.1)
     execjs (2.10.2)
       json (>= 2)
-    gds-api-adapters (104.0.0)
+    gds-api-adapters (104.0.1)
       addressable
       link_header
       null_logger
@@ -217,10 +217,10 @@ GEM
     marcel (1.2.1)
     matrix (0.4.3)
     method_source (1.1.0)
-    mime-types (3.7.0)
+    mime-types (3.7.1)
       logger
       mime-types-data (~> 3.2025, >= 3.2025.0507)
-    mime-types-data (3.2026.1103)
+    mime-types-data (3.2026.1209)
     mini_mime (1.1.5)
     mini_portile2 (2.8.9)
     minitest (6.1.0)
