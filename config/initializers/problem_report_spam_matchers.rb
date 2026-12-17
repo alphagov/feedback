@@ -8,6 +8,8 @@ Rails.application.config.problem_report_spam_matchers = [
   # get rid of very low-quality feedback where "what_wrong" and "what_doing" are
   # either single words or missing completely
   ->(ticket) { ticket.what_wrong&.exclude?(" ") && ticket.what_doing&.exclude?(" ") },
+  # get rid of excessively long feedback (more than 65k characters)
+  ->(ticket) { ticket.what_wrong.to_s.length > 65_000 && ticket.what_doing.to_s.length > 65_000 },
   ->(ticket) { ticket.giraffe.present? },
   # mark duplicate values in "what_wrong" and "what_doing" fields as spam
   ->(ticket) { ticket.what_wrong == ticket.what_doing },
